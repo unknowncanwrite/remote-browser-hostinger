@@ -1,0 +1,1 @@
+{"description": "Private server-side web browser / reverse proxy hosted on Hostinger (ERP-ready: Select2, DataTables, antiforgery)", "engines": {"node": ">=18"}, "main": "server.js", "name": "remote-browser-hostinger", "private": true, "scripts": {"start": "node server.js", "test": "node test/run-tests.js"}, "version": "3.1.0"}
